@@ -1,0 +1,10 @@
+# Секрети лабораторної 6: не комітити
+certs/
+*.key
+*.csr
+*.srl
+passwd
+esp32_secure/secrets.h
+__pycache__/
+*.pyc
+*.bak*

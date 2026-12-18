@@ -1,0 +1,14 @@
+# Права по темах для трьох користувачів (завдання 2).
+# admin - адміністратор: повний доступ до всього дерева теплиці.
+user admin
+topic readwrite college/alk43/greenhouse/#
+
+# sensor01 - сенсорний пристрій: лише публікує дані; команд не отримує.
+user sensor01
+topic write college/alk43/greenhouse/telemetry
+topic write college/alk43/greenhouse/status
+
+# actuator01 - виконавчий пристрій (лампа, реле): читає команди, публікує свій стан.
+user actuator01
+topic read college/alk43/greenhouse/cmd/#
+topic write college/alk43/greenhouse/state/#
