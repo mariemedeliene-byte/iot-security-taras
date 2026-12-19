@@ -145,6 +145,6 @@ python attacks/mqtt_tool.py check --host localhost --port 8883 --cafile certs/ca
 
 Відповідно до принципів академічної доброчесності зазначаю, що під час виконання роботи використовувався ШІ-асистент Claude (Anthropic) для: налагодження коду, пошуку довідкової інформації та форматування звітів і документації.
 
-- Інструмент: Claude (Anthropic), через Claude Code.
+- Інструмент: Claude (Anthropic).
 - Мета: налагодження коду, пошук довідкової інформації, форматування звітів і документації.
-- Що увійшло до роботи: конфігурації Mosquitto, скрипти, `attacks/mqtt_tool.py`, скетч `esp32_secure`, таблиці й текст README.
+- Фрагменти, що увійшли до роботи: конфігурації та скрипти Mosquitto (`mosquitto/`), `attacks/mqtt_tool.py`, скетч `esp32_secure/`, таблиці `comparison_table.md` і `risk_table.md`, текст README.
