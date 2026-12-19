@@ -8,3 +8,8 @@ esp32_secure/secrets.h
 __pycache__/
 *.pyc
 *.bak*
+*.pem
+*.crt.key
+secrets*.txt
+secrets*.json
+client_secret*.json
